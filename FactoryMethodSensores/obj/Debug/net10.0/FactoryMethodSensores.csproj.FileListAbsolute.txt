@@ -1,0 +1,14 @@
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\bin\Debug\net10.0\FactoryMethodSensores.exe
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\bin\Debug\net10.0\FactoryMethodSensores.deps.json
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\bin\Debug\net10.0\FactoryMethodSensores.runtimeconfig.json
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\bin\Debug\net10.0\FactoryMethodSensores.dll
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\bin\Debug\net10.0\FactoryMethodSensores.pdb
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.AssemblyInfoInputs.cache
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.AssemblyInfo.cs
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.csproj.CoreCompileInputs.cache
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.dll
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\refint\FactoryMethodSensores.dll
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.pdb
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\FactoryMethodSensores.genruntimeconfig.cache
+C:\Users\ramir\source\repos\FactoryMethodSensores\FactoryMethodSensores\obj\Debug\net10.0\ref\FactoryMethodSensores.dll
